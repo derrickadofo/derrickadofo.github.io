@@ -135,12 +135,12 @@ const translations = {
   },
 
   de: {
-    page_title_home: "Derrick Fosu Adofo | DatenAnalyst",
+    page_title_home: "Derrick Fosu Adofo | Datenanalyst",
     page_title_projects: "Projekte | Derrick Fosu Adofo",
     page_title_resume: "Lebenslauf | Derrick Fosu Adofo",
     page_title_contact: "Kontakt | Derrick Fosu Adofo",
 
-    brand_role: "Daten Analyst",
+    brand_role: "Datenanalyst",
     nav_projects: "Projekte",
     nav_resume: "Lebenslauf",
     nav_contact: "Kontakt",
@@ -150,7 +150,7 @@ const translations = {
 
     hero_title: "Hallo",
     hero_subtitle: "Über mich",
-    hero_p1: "Ich bin ein prozessorientierter Daten Analyst mit fundierten Kenntnissen in SQL, Excel, Power BI und automatisierter Berichterstattung. Mein Weg in die Datenanalyse begann im Logistik- und Ablaufcontrolling, wo ich durch Datenanalysen und Prozessstandardisierung die termingerechte Abwicklungsquote von 89 % auf 95 % steigern konnte.",
+    hero_p1: "Ich bin ein prozessorientierter Datenanalyst mit fundierten Kenntnissen in SQL, Excel, Power BI und automatisierter Berichterstattung. Mein Weg in die Datenanalyse begann im Logistik- und Ablaufcontrolling, wo ich durch Datenanalysen und Prozessstandardisierung die termingerechte Abwicklungsquote von 89 % auf 95 % steigern konnte.",
     hero_p2: "Nach meinem M.Sc. in Angewandten Geowissenschaften an der RWTH Aachen und meiner Tätigkeit als Data Consultant in Großbritannien habe ich mich auf die Zusammenführung heterogener Betriebsdaten, die Entwicklung interaktiver KPI-Dashboards und Ursachenanalysen (Root Cause Analysis) zur Beseitigung manueller Prozessengpässe spezialisiert.",
     hero_p3: "Bei jedem Projekt starte ich mit einer konkreten betriebswirtschaftlichen Fragestellung statt mit dem Tool – und verknüpfe technische Datenlösungen mit klaren Entscheidungen in Logistik und Controlling. Mit Wohnsitz in Wittlich (reisebereit) vertiefe ich aktuell meine Kompetenzen in KI-gestützter Prozessoptimierung und Automatisierung.",
     chip_location: "Wittlich, Deutschland (Reisebereit)",
@@ -191,9 +191,9 @@ const translations = {
 
     resume_title: "Lebenslauf",
     btn_open_pdf: "PDF öffnen ↗",
-    cv_role: "Daten Analyst",
+    cv_role: "Datenanalyst",
     cv_address_line: "Friedrichstraße 5, 54516 Wittlich (Reisebereit) | 015737942981 | derrickfosuadofo@gmail.com",
-    cv_summary: "Prozessorientierter Daten Analyst mit fundierten Kenntnissen in SQL, Excel, Datenaufbereitung und automatisierter Berichterstattung. Praktische Erfahrung in der Zusammenführung heterogener Datenquellen, der Erstellung interaktiver BI-Dashboards und der Beseitigung manueller Prozessengpässe. Verständnis dafür, technische Daten- und IT-Lösungen nahtlos mit betriebswirtschaftlichen Anforderungen in Logistik und Controlling zu verknüpfen.",
+    cv_summary: "Prozessorientierter Datenanalyst mit fundierten Kenntnissen in SQL, Excel, Datenaufbereitung und automatisierter Berichterstattung. Praktische Erfahrung in der Zusammenführung heterogener Datenquellen, der Erstellung interaktiver BI-Dashboards und der Beseitigung manueller Prozessengpässe. Verständnis dafür, technische Daten- und IT-Lösungen nahtlos mit betriebswirtschaftlichen Anforderungen in Logistik und Controlling zu verknüpfen.",
 
     cv_sec_competencies: "Kernkompetenzen",
     comp1_title: "Controlling & Reporting:",
