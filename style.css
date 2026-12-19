@@ -1,36 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@600;700&display=swap');
 
-:root,
-[data-theme="dark"] {
-  --bg-main: #1a1a1a;
-  --bg-card: #222222;
-  --bg-elevated: #2a2a2a;
-  --bg-elevated-hover: #363636;
-  --bg-pill-switch: #252525;
-  --bg-banner: #202020;
-  --border-subtle: #333333;
-  --border-strong: #444444;
-  --border-input: #777777;
-  --text-primary: #f2f2f2;
-  --text-secondary: #dcdcdc;
-  --text-muted: #b0b0b0;
-  --text-tag: #d4d4d4;
-  --nav-hover: rgba(255, 255, 255, 0.08);
-  --nav-active-bg: #f2f2f2;
-  --nav-active-text: #1a1a1a;
-  --accent-coral: #e06c53;
-  --accent-mustard: #e5b54b;
-  --accent-teal: #88c5cc;
-  --card-shadow: none;
-  --resume-border: transparent;
-  --resume-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
-
-  --font-serif: 'Playfair Display', Georgia, serif;
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
-}
-
-[data-theme="light"] {
+:root {
   --bg-main: #f3f3f1;
   --bg-card: #ffffff;
   --bg-elevated: #e6e6e2;
@@ -53,6 +23,10 @@
   --card-shadow: 0 4px 20px rgba(26, 26, 26, 0.05);
   --resume-border: #dcdcd7;
   --resume-shadow: 0 6px 24px rgba(26, 26, 26, 0.08);
+
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
 }
 
 * {

@@ -292,30 +292,6 @@ function applyLanguage(lang) {
   });
 }
 
-
-// --- Theme Management (Dark | Light | System) ---
-function resolveTheme(choice) {
-  if (choice === "system") {
-    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
-      ? "dark"
-      : "light";
-  }
-  return choice === "light" ? "light" : "dark";
-}
-
-function applyTheme(choice) {
-  const validChoice = ["dark", "light", "system"].includes(choice) ? choice : "dark";
-  localStorage.setItem("portfolio_theme", validChoice);
-  const resolved = resolveTheme(validChoice);
-  document.documentElement.setAttribute("data-theme", resolved);
-
-  document.querySelectorAll(".theme-btn").forEach((btn) => {
-    const isSelected = btn.getAttribute("data-theme-choice") === validChoice;
-    btn.classList.toggle("active", isSelected);
-    btn.setAttribute("aria-pressed", isSelected ? "true" : "false");
-  });
-}
-
 if (window.matchMedia) {
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
     if ((localStorage.getItem("portfolio_theme") || "dark") === "system") {
@@ -325,14 +301,6 @@ if (window.matchMedia) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  const savedTheme = localStorage.getItem("portfolio_theme") || "dark";
-  applyTheme(savedTheme);
-
-  document.querySelectorAll(".theme-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      applyTheme(btn.getAttribute("data-theme-choice"));
-    });
-  });
 
   const savedLang = localStorage.getItem("portfolio_lang") || "en";
   applyLanguage(savedLang);
