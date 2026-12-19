@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects | Derrick Fosu Adofo</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem("portfolio_theme") || "dark";
+      var resolved = saved === "system"
+        ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+        : (saved === "light" ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", resolved);
+    })();
+  </script>
   <link rel="stylesheet" href="style.css" />
   <script src="lang.js" defer></script>
 </head>
@@ -20,9 +29,25 @@
         <a href="resume.html" data-i18n="nav_resume">Resume</a>
         <a href="contact.html" data-i18n="nav_contact">Contact</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language switcher">
-        <button type="button" class="lang-btn active" data-lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="de">DE</button>
+      <div class="nav-controls">
+        <div class="theme-switch" role="group" aria-label="Color theme switcher">
+          <button type="button" class="theme-btn active" data-theme-choice="dark" aria-label="Dark mode" title="Dark mode">
+            <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <span class="theme-label" data-i18n="theme_dark">Dark</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-choice="light" aria-label="Light mode" title="Light mode">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <span class="theme-label" data-i18n="theme_light">Light</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-choice="system" aria-label="System theme" title="System setting">
+            <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            <span class="theme-label" data-i18n="theme_system">System</span>
+          </button>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+        </div>
       </div>
     </div>
   </header>
@@ -35,23 +60,21 @@
 
     <!-- Category Jump Pills -->
     <div class="filter-pills">
-      <a href="#team-projects" class="pill pill-mustard" data-i18n="pill_team">Team Projects</a>
+      <a href="#team-projects" class="pill pill-mustard" data-i18n="pill_team">Supply Chain</a>
       <a href="#powerbi" class="pill pill-coral" data-i18n="pill_powerbi">Power BI</a>
       <a href="#sql" class="pill pill-teal" data-i18n="pill_sql">SQL</a>
-      <a href="#excel" class="pill pill-coral" data-i18n="pill_excel">Excel</a>
-      <a href="#python" class="pill pill-teal" data-i18n="pill_python">Python</a>
     </div>
 
     <hr class="section-divider" />
 
-    <!-- TEAM PROJECTS SECTION -->
+    <!-- SUPPLY CHAIN / TEAM PROJECTS SECTION -->
     <section id="team-projects" class="tool-section">
-      <h2 class="tool-heading" data-i18n="sec_team_title">Team Projects</h2>
-      <p class="tool-desc" data-i18n="sec_team_desc">Collaborative end-to-end analytics and business intelligence capstone work.</p>
+      <h2 class="tool-heading" data-i18n="sec_team_title">Supply Chain Analytics</h2>
+      <p class="tool-desc" data-i18n="sec_team_desc">End-to-end supply chain analytics, data modeling, and management reporting.</p>
 
       <article class="project-card">
         <div class="project-visual">
-          <img src="assets/supply-chain-tree.png" alt="Power BI Decomposition Tree showing 8,497 late deliveries across shipping regions" />
+          <img src="assets/supply-chain-tree.png?v=2" alt="Power BI scatter plot analyzing effective discount rate vs. profit margin across product categories" />
         </div>
         <div class="project-body">
           <div>
@@ -59,9 +82,9 @@
               <span data-i18n="proj1_tool">Power BI &amp; PostgreSQL</span>
               <span data-i18n="proj1_date">Oct 2026</span>
             </div>
-            <h3 class="project-title" data-i18n="proj1_title">Supply Chain Management Report &amp; Data Storytelling</h3>
+            <h3 class="project-title" data-i18n="proj1_title">DataCo Supply Chain Analytics &amp; Data Storytelling</h3>
             <blockquote class="project-callout" data-i18n="proj1_callout">
-              Pinpointed 8,497 late deliveries across global shipping routes (led by Western Europe with 2,717 and Central America with 2,560) and modeled how aggressive discounting erodes net profit margins.
+              Identified product categories falling into the Danger Zone when effective discounts exceed 10.14%, pushing profit margins below the 12% target threshold.
             </blockquote>
             <p class="project-summary" data-i18n="proj1_summary">
               How do regional bottlenecks and discounting strategies impact supply chain profitability? Using the DataCo Smart Supply Chain dataset, raw operational records were staged in PostgreSQL, normalized into a Star Schema (fact_order_line plus customer, product, shipping, payment, and order dimensions), cleaned in Power Query, and modeled with DAX measures and Time Intelligence calculation groups in Power BI.
@@ -76,20 +99,82 @@
             </div>
           </div>
           <div class="project-links">
-            <a href="https://github.com/derrickadofo" target="_blank" rel="noopener" data-i18n="proj1_link_github">GitHub Profile ↗</a>
+            <a href="https://github.com/derrickadofo/Dataco_Supply_Chain_Analytics" target="_blank" rel="noopener" data-i18n="proj_link_repo">View Repository ↗</a>
           </div>
         </div>
       </article>
     </section>
 
-    <!-- ADDITIONAL INDIVIDUAL TOOL SECTIONS READY FOR YOUR NEXT PROJECTS -->
-    <div id="powerbi"></div>
-    <div id="sql"></div>
-    <div id="excel"></div>
-    <div id="python"></div>
+    <!-- POWER BI / RETAIL ANALYTICS SECTION -->
+    <section id="powerbi" class="tool-section">
+      <h2 class="tool-heading" data-i18n="sec_powerbi_title">Power BI &amp; Retail Analytics</h2>
+      <p class="tool-desc" data-i18n="sec_powerbi_desc">Interactive KPI dashboards, profitability analysis, and business intelligence reporting.</p>
+
+      <article class="project-card">
+        <div class="project-body" style="grid-column: 1 / -1;">
+          <div>
+            <div class="project-meta">
+              <span data-i18n="proj2_tool">Power BI &amp; Excel</span>
+              <span data-i18n="proj2_date">2026</span>
+            </div>
+            <h3 class="project-title" data-i18n="proj2_title">Global Superstore Analytics</h3>
+            <blockquote class="project-callout" data-i18n="proj2_callout">
+              Evaluated sales performance, regional profitability, and discounting patterns across global retail markets to highlight margin drivers and loss-making segments.
+            </blockquote>
+            <p class="project-summary" data-i18n="proj2_summary">
+              End-to-end commercial analytics project exploring the Global Superstore dataset. Focused on cleaning and transforming sales, shipping, and product records, designing structured KPI reporting, and uncovering actionable insights into customer segments, shipping modes, and category-level profitability.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-tag">Power BI</span>
+              <span class="skill-tag">Data Cleaning</span>
+              <span class="skill-tag">KPI Reporting</span>
+              <span class="skill-tag">Profitability Analysis</span>
+              <span class="skill-tag">Data Visualization</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/derrickadofo/global-superstore-analytics" target="_blank" rel="noopener" data-i18n="proj_link_repo">View Repository ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SQL & POWER BI SECTION -->
+    <section id="sql" class="tool-section">
+      <h2 class="tool-heading" data-i18n="sec_sql_title">SQL &amp; Financial Analytics</h2>
+      <p class="tool-desc" data-i18n="sec_sql_desc">Relational querying, data modeling, and executive Power BI dashboards for financial datasets.</p>
+
+      <article class="project-card">
+        <div class="project-body" style="grid-column: 1 / -1;">
+          <div>
+            <div class="project-meta">
+              <span data-i18n="proj3_tool">SQL &amp; Power BI</span>
+              <span data-i18n="proj3_date">2026</span>
+            </div>
+            <h3 class="project-title" data-i18n="proj3_title">Banking Analytics (SQL &amp; Power BI)</h3>
+            <blockquote class="project-callout" data-i18n="proj3_callout">
+              Combined structured SQL querying and Power BI visualization to track core banking KPIs, customer metrics, and financial performance trends.
+            </blockquote>
+            <p class="project-summary" data-i18n="proj3_summary">
+              An integrated SQL-to-Power BI analytics workflow designed for banking and financial data. Raw tables are queried, aggregated, and validated in SQL before feeding interactive Power BI dashboards built to support clear, data-driven decision-making for business stakeholders.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">Power BI</span>
+              <span class="skill-tag">Data Modeling</span>
+              <span class="skill-tag">Financial KPIs</span>
+              <span class="skill-tag">Dashboard Design</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/derrickadofo/banking-analytics-SQL-PowerBI" target="_blank" rel="noopener" data-i18n="proj_link_repo">View Repository ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
 
     <div class="upcoming-banner" data-i18n="upcoming_note">
-      More individual projects across SQL, Excel, Power BI, and Python are being added shortly.
+      Explore more repositories and ongoing experiments on my GitHub profile.
     </div>
   </main>
 </body>

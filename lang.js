@@ -9,6 +9,9 @@ const translations = {
     nav_projects: "Projects",
     nav_resume: "Resume",
     nav_contact: "Contact",
+    theme_dark: "Dark",
+    theme_light: "Light",
+    theme_system: "System",
 
     hero_title: "Hello",
     hero_subtitle: "A bit about me",
@@ -16,7 +19,7 @@ const translations = {
     hero_p2: "After completing my M.Sc. in Applied Geosciences at RWTH Aachen University and working as a Data Consultant in the UK, I focused on consolidating heterogeneous operational datasets, building interactive KPI dashboards, and conducting root cause analyses to eliminate manual bottlenecks across controlling and logistics.",
     hero_p3: "In every project, I start with a practical business question rather than a tool—bridging technical data solutions with clear, actionable decisions. Based in Wittlich, Germany (open to travel and relocation), I am currently expanding my expertise in AI-assisted process optimization and workflow automation.",
     chip_location: "Wittlich, Germany (Open to Travel)",
-    chip_certs: "Google Advanced Data Analytics",
+    chip_certs: "Microsoft PL-300 • Data Analyst IHK • Google ADA",
     chip_focus: "SQL • Power BI • Excel • Python",
 
     projects_title: "Projects",
@@ -27,15 +30,29 @@ const translations = {
     pill_excel: "Excel",
     pill_python: "Python",
 
-    sec_team_title: "Team Projects",
-    sec_team_desc: "Collaborative end-to-end analytics and business intelligence capstone work.",
+    sec_team_title: "Supply Chain Analytics",
+    sec_team_desc: "End-to-end supply chain analytics, data modeling, and management reporting.",
     proj1_tool: "Power BI & PostgreSQL",
     proj1_date: "Oct 2026",
-    proj1_title: "Supply Chain Management Report & Data Storytelling",
-    proj1_callout: "Pinpointed 8,497 late deliveries across global shipping routes (led by Western Europe with 2,717 and Central America with 2,560) and modeled how aggressive discounting erodes net profit margins.",
+    proj1_title: "DataCo Supply Chain Analytics & Data Storytelling",
+    proj1_callout: "Identified product categories falling into the Danger Zone when effective discounts exceed 10.14%, pushing profit margins below the 12% target threshold.",
     proj1_summary: "How do regional bottlenecks and discounting strategies impact supply chain profitability? Using the DataCo Smart Supply Chain dataset, raw operational records were staged in PostgreSQL, normalized into a Star Schema (fact_order_line plus customer, product, shipping, payment, and order dimensions), cleaned in Power Query, and modeled with DAX measures and Time Intelligence calculation groups in Power BI.",
-    proj1_link_github: "GitHub Profile ↗",
-    upcoming_note: "More individual projects across SQL, Excel, Power BI, and Python are being added shortly.",
+    sec_powerbi_title: "Power BI & Retail Analytics",
+    sec_powerbi_desc: "Interactive KPI dashboards, profitability analysis, and business intelligence reporting.",
+    proj2_tool: "Power BI & Excel",
+    proj2_date: "2026",
+    proj2_title: "Global Superstore Analytics",
+    proj2_callout: "Evaluated sales performance, regional profitability, and discounting patterns across global retail markets to highlight margin drivers and loss-making segments.",
+    proj2_summary: "End-to-end commercial analytics project exploring the Global Superstore dataset. Focused on cleaning and transforming sales, shipping, and product records, designing structured KPI reporting, and uncovering actionable insights into customer segments, shipping modes, and category-level profitability.",
+    sec_sql_title: "SQL & Financial Analytics",
+    sec_sql_desc: "Relational querying, data modeling, and executive Power BI dashboards for financial datasets.",
+    proj3_tool: "SQL & Power BI",
+    proj3_date: "2026",
+    proj3_title: "Banking Analytics (SQL & Power BI)",
+    proj3_callout: "Combined structured SQL querying and Power BI visualization to track core banking KPIs, customer metrics, and financial performance trends.",
+    proj3_summary: "An integrated SQL-to-Power BI analytics workflow designed for banking and financial data. Raw tables are queried, aggregated, and validated in SQL before feeding interactive Power BI dashboards built to support clear, data-driven decision-making for business stakeholders.",
+    proj_link_repo: "View Repository ↗",
+    upcoming_note: "Explore more repositories and ongoing experiments on my GitHub profile.",
 
     resume_title: "Resume",
     btn_open_pdf: "Open PDF ↗",
@@ -69,19 +86,25 @@ const translations = {
     exp2_b2: "Prepared and validated operational data for plausibility during periodic financial closings and operational planning cycles.",
     exp2_b3: "Analyzed and standardized daily supply chain workflows, increasing the on-time fulfillment rate from 89% to 95%.",
 
-    cv_sec_certs: "Further Training & Certificates",
+    cv_sec_certs: "Certifications & Further Training",
+    cert_ihk_title: "Data Analyst IHK — IHK Akademie München und Oberbayern (50 hrs)",
+    cert_ihk_date: "12/2026",
+    cert_ihk_desc: "Completed: 11.12.2026. Topics: ETL processes, visual analytics & BI reporting, database management, machine learning, workflow control, and agile data project execution.",
+    cert_pl300_title: "Microsoft Certified: Power BI Data Analyst Associate (PL-300)",
+    cert_pl300_date: "11/2026 – 11/2027",
+    cert_pl300_desc: "Credential ID: 55F684F18AA1DBC8 | Certification No.: 729059-76Q75F | Earned: 29.11.2026. Focus: Data modeling, Power Query, DAX, UX-oriented dashboard design, and self-service BI governance.",
     cert1_title: "Qualification in Digitalization, Process Automation & AI (BAG-funded)",
     cert1_date: "06/2026 – Present",
     cert1_desc: "Focus: AI-assisted process optimization, digital transformation, and automation of operational workflows.",
     cert2_title: "Google Advanced Data Analytics Professional Certificate (Google / Coursera)",
-    cert2_date: "01/2025 – 03/2025",
-    cert2_desc: "Focus: Advanced data analysis, statistical modeling, Python, SQL, and data visualization.",
+    cert2_date: "03/2025",
+    cert2_desc: "Issued: 14.03.2025 (Verify: credly.com/go/j0wq7XgE). Focus: Advanced data analysis, statistical modeling, Python, SQL, and data visualization.",
 
     cv_sec_education: "Education",
     edu1_degree: "M.Sc. Applied Geosciences – Energy & Resources",
     edu1_date: "10/2020 – 07/2024",
     edu1_uni: "RWTH Aachen University, Aachen, Germany",
-    edu1_desc: "Focus: Quantitative-analytical methods, data modeling, complex resource management, and multivariate data analysis.",
+    edu1_desc: "Graduated: 25.07.2024 (Faculty of Georesources and Materials Engineering). Focus: Quantitative-analytical methods, data modeling, complex resource management, and multivariate data analysis.",
     edu2_degree: "B.Sc. Geological Engineering",
     edu2_date: "10/2011 – 06/2015",
     edu2_uni: "Kwame Nkrumah University for Science and Technology (KNUST), Ghana",
@@ -121,6 +144,9 @@ const translations = {
     nav_projects: "Projekte",
     nav_resume: "Lebenslauf",
     nav_contact: "Kontakt",
+    theme_dark: "Dunkel",
+    theme_light: "Hell",
+    theme_system: "System",
 
     hero_title: "Hallo",
     hero_subtitle: "Über mich",
@@ -128,7 +154,7 @@ const translations = {
     hero_p2: "Nach meinem M.Sc. in Angewandten Geowissenschaften an der RWTH Aachen und meiner Tätigkeit als Data Consultant in Großbritannien habe ich mich auf die Zusammenführung heterogener Betriebsdaten, die Entwicklung interaktiver KPI-Dashboards und Ursachenanalysen (Root Cause Analysis) zur Beseitigung manueller Prozessengpässe spezialisiert.",
     hero_p3: "Bei jedem Projekt starte ich mit einer konkreten betriebswirtschaftlichen Fragestellung statt mit dem Tool – und verknüpfe technische Datenlösungen mit klaren Entscheidungen in Logistik und Controlling. Mit Wohnsitz in Wittlich (reisebereit) vertiefe ich aktuell meine Kompetenzen in KI-gestützter Prozessoptimierung und Automatisierung.",
     chip_location: "Wittlich, Deutschland (Reisebereit)",
-    chip_certs: "Google Advanced Data Analytics",
+    chip_certs: "Microsoft PL-300 • Data Analyst IHK • Google ADA",
     chip_focus: "SQL • Power BI • Excel • Python",
 
     projects_title: "Projekte",
@@ -139,15 +165,29 @@ const translations = {
     pill_excel: "Excel",
     pill_python: "Python",
 
-    sec_team_title: "Teamprojekte",
-    sec_team_desc: "Kollaborative End-to-End-Projekte in Business Intelligence und Management Reporting.",
+    sec_team_title: "Supply Chain Analytics",
+    sec_team_desc: "End-to-End-Analysen der Lieferkette, Datenmodellierung und Management Reporting.",
     proj1_tool: "Power BI & PostgreSQL",
     proj1_date: "Okt. 2026",
-    proj1_title: "Power BI Management Report & Data Storytelling (Supply Chain)",
-    proj1_callout: "8.497 verspätete Lieferungen entlang globaler Versandwege identifiziert (angeführt von Westeuropa mit 2.717 und Zentralamerika mit 2.560) und den Einfluss hoher Rabatte auf die Nettogewinnmarge modelliert.",
+    proj1_title: "DataCo Supply Chain Analytics & Data Storytelling",
+    proj1_callout: "Produktkategorien in der Gefahrenzone identifiziert: Ab einem effektiven Rabattsatz von über 10,14 % sinkt die Gewinnmarge unter die Zielmarge von 12 %.",
     proj1_summary: "Wie wirken sich regionale Lieferengpässe und Rabattstrategien auf die Profitabilität der Lieferkette aus? Auf Basis des DataCo-Smart-Supply-Chain-Datensatzes wurden Rohdaten in PostgreSQL gestaged, in ein normalisiertes Sternschema (fact_order_line sowie Kunden-, Produkt-, Versand-, Zahlungs- und Bestelldimensionen) überführt, in Power Query bereinigt und in Power BI mit DAX-Measures sowie Time-Intelligence-Calculation-Groups modelliert.",
-    proj1_link_github: "GitHub-Profil ↗",
-    upcoming_note: "Weitere Einzelprojekte in SQL, Excel, Power BI und Python folgen in Kürze.",
+    sec_powerbi_title: "Power BI & Retail Analytics",
+    sec_powerbi_desc: "Interaktive KPI-Dashboards, Profitabilitätsanalysen und Business-Intelligence-Reporting.",
+    proj2_tool: "Power BI & Excel",
+    proj2_date: "2026",
+    proj2_title: "Global Superstore Analytics",
+    proj2_callout: "Analyse von Umsatzentwicklung, regionaler Profitabilität und Rabattmustern im globalen Einzelhandel zur Identifikation von Margentreibern und Verlustsegmenten.",
+    proj2_summary: "End-to-End-Analyseprojekt auf Basis des Global-Superstore-Datensatzes. Schwerpunkt auf Bereinigung und Transformation von Verkaufs-, Versand- und Produktdaten, strukturiertem KPI-Reporting sowie Erkenntnissen zu Kundensegmenten, Versandarten und Kategorie-Profitabilität.",
+    sec_sql_title: "SQL & Finanzanalysen",
+    sec_sql_desc: "Relationale Abfragen, Datenmodellierung und Power-BI-Dashboards für Finanzdatensätze.",
+    proj3_tool: "SQL & Power BI",
+    proj3_date: "2026",
+    proj3_title: "Banking Analytics (SQL & Power BI)",
+    proj3_callout: "Kombination aus strukturierten SQL-Abfragen und Power-BI-Visualisierung zur Steuerung zentraler Bankkennzahlen, Kundenmetriken und Finanztrends.",
+    proj3_summary: "Integrierter SQL-zu-Power-BI-Workflow für Bank- und Finanzdaten. Rohdaten werden in SQL abgefragt, aggregiert und validiert, bevor sie interaktive Power-BI-Dashboards für fundierte Geschäftsentscheidungen speisen.",
+    proj_link_repo: "Repository ansehen ↗",
+    upcoming_note: "Weitere Repositories und laufende Analysen findest du direkt auf meinem GitHub-Profil.",
 
     resume_title: "Lebenslauf",
     btn_open_pdf: "PDF öffnen ↗",
@@ -181,19 +221,25 @@ const translations = {
     exp2_b2: "Aufbereitung und Prüfung von Betriebsdaten auf Plausibilität im Rahmen periodischer Abschlüsse und operativer Planungen.",
     exp2_b3: "Analyse und Standardisierung täglicher Lieferkettenprozesse; Steigerung der termingerechten Abwicklungsquote von 89 % auf 95 %.",
 
-    cv_sec_certs: "Weiterbildungen & Zertifikate",
+    cv_sec_certs: "Zertifikate & Weiterbildungen",
+    cert_ihk_title: "Data Analyst IHK — IHK Akademie München und Oberbayern (50 UStd.)",
+    cert_ihk_date: "12/2026",
+    cert_ihk_desc: "Abschluss: 11.12.2026. Inhalte: ETL-Prozesse, visuelle Analyse & BI-Reporting, Datenbankarbeit, Machine Learning, Workflow Control sowie agile Planung und Umsetzung von Datenprojekten.",
+    cert_pl300_title: "Microsoft Certified: Power BI Data Analyst Associate (PL-300)",
+    cert_pl300_date: "11/2026 – 11/2027",
+    cert_pl300_desc: "Credential ID: 55F684F18AA1DBC8 | Certification No.: 729059-76Q75F | Ausgestellt am 29.11.2026. Schwerpunkte: Datenmodellierung, Power Query, DAX, UX-orientiertes Dashboard-Design und Self-Service-BI-Governance.",
     cert1_title: "Qualifizierung für Digitalisierung, Prozessautomatisierung & KI (BAG-gefördert)",
     cert1_date: "06/2026 – laufend",
     cert1_desc: "Schwerpunkt: KI-gestützte Prozessoptimierung, digitale Transformation & Automatisierung operativer Abläufe.",
     cert2_title: "Google Advanced Data Analytics Professional Certificate (Google / Coursera)",
-    cert2_date: "01/2025 – 03/2025",
-    cert2_desc: "Fortgeschrittene Datenanalyse, statistische Modellierung, Python, SQL & Datenvisualisierung.",
+    cert2_date: "03/2025",
+    cert2_desc: "Ausgestellt am 14.03.2025 (Verifizierung: credly.com/go/j0wq7XgE). Fortgeschrittene Datenanalyse, statistische Modellierung, Python, SQL & Datenvisualisierung.",
 
     cv_sec_education: "Ausbildung",
     edu1_degree: "M.Sc. Angewandte Geowissenschaften – Energie & Rohstoffe",
     edu1_date: "10/2020 – 07/2024",
     edu1_uni: "RWTH Aachen University, Aachen, Deutschland",
-    edu1_desc: "Schwerpunkte: Quantitativ-analytische Methoden, Datenmodellierung, komplexes Ressourcenmanagement und multivariate Datenanalysen.",
+    edu1_desc: "Abschluss: 25.07.2024 (Fakultät für Georessourcen und Materialtechnik). Schwerpunkte: Quantitativ-analytische Methoden, Datenmodellierung, komplexes Ressourcenmanagement und multivariate Datenanalysen.",
     edu2_degree: "B.Sc. Geological Engineering",
     edu2_date: "10/2011 – 06/2015",
     edu2_uni: "Kwame Nkrumah University for Science and Technology (KNUST), Ghana",
@@ -246,7 +292,48 @@ function applyLanguage(lang) {
   });
 }
 
+
+// --- Theme Management (Dark | Light | System) ---
+function resolveTheme(choice) {
+  if (choice === "system") {
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
+  }
+  return choice === "light" ? "light" : "dark";
+}
+
+function applyTheme(choice) {
+  const validChoice = ["dark", "light", "system"].includes(choice) ? choice : "dark";
+  localStorage.setItem("portfolio_theme", validChoice);
+  const resolved = resolveTheme(validChoice);
+  document.documentElement.setAttribute("data-theme", resolved);
+
+  document.querySelectorAll(".theme-btn").forEach((btn) => {
+    const isSelected = btn.getAttribute("data-theme-choice") === validChoice;
+    btn.classList.toggle("active", isSelected);
+    btn.setAttribute("aria-pressed", isSelected ? "true" : "false");
+  });
+}
+
+if (window.matchMedia) {
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
+    if ((localStorage.getItem("portfolio_theme") || "dark") === "system") {
+      applyTheme("system");
+    }
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  const savedTheme = localStorage.getItem("portfolio_theme") || "dark";
+  applyTheme(savedTheme);
+
+  document.querySelectorAll(".theme-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      applyTheme(btn.getAttribute("data-theme-choice"));
+    });
+  });
+
   const savedLang = localStorage.getItem("portfolio_lang") || "en";
   applyLanguage(savedLang);
 
